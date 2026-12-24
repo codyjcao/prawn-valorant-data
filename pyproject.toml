@@ -1,0 +1,11 @@
+[project]
+name = "prawn-valorant-data"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.14.4",
+    "requests>=2.34.2",
+    "tagged-enum>=1.0.0",
+]
