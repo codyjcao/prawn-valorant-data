@@ -1,3 +1,5 @@
-from .models import MatchDetails, PlayerPerformance, RegisteredPlayer
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
 
-__all__ = ("MatchDetails", "PlayerPerformance", "RegisteredPlayer")
+from .models import *
+from .providers import *
