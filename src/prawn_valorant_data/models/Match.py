@@ -7,8 +7,6 @@ from typing import NamedTuple
 from uuid import UUID
 from datetime import datetime
 
-from tagged_enum import TaggedEnum
-
 from .Region import Region
 from .Player import Player
 
