@@ -6,7 +6,7 @@ __all__ = ("Region",)
 from enum import Enum, auto
 
 
-class Region(str, Enum):
+class Region(Enum):
     NA = auto()
     EU = auto()
     AP = auto()

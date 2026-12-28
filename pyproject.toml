@@ -15,5 +15,20 @@ dependencies = [
 requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.pylint.messages_control]
+disable = [
+    "missing-class-docstring",
+    "missing-function-docstring",
+    "invalid-enum-extension",
+    "protected-access",
+    "trailing-whitespace",
+    "missing-final-newline",
+    "logging-fstring-interpolation",
+]

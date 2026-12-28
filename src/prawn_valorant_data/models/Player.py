@@ -8,6 +8,7 @@ from uuid import UUID
 from datetime import datetime
 
 from .Team import Team
+from .Region import Region
 
 
 class Player(NamedTuple):
@@ -15,6 +16,8 @@ class Player(NamedTuple):
     riot_name: str
     riot_tag: str
     tracking_enabled: bool
+
+    region: Region
 
     started_tracking_at: datetime
     last_update_at: datetime

@@ -6,7 +6,7 @@ __all__ = ("MatchProvider",)
 from typing import Protocol
 from uuid import UUID
 
-from valorant_data.models import Match, Region
+from prawn_valorant_data.models import Match, Region
 
 
 class MatchProvider(Protocol):

@@ -10,7 +10,7 @@ from uuid import UUID
 
 import httpx
 
-from valorant_data.models import Match, Player, Region, Team
+from prawn_valorant_data.models import Match, Player, Region, Team
 
 from .MatchProvider import MatchProvider
 from .IdProvider import IdProvider
